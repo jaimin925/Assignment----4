@@ -1,0 +1,6 @@
+device_name,role,wired_or_wifi,room,default_gateway
+Modem/ONT,Receives internet from ISP,Wired,Living Room,
+Wi-Fi Router,Connects devices to internet,Wired/Wi-Fi,Living Room,192.168.1.1
+Laptop,Used for study and work,Wi-Fi,Bedroom,
+Mobile Phone,Communication and internet,Wi-Fi,Bedroom,
+Smart TV,Online entertainment,Wi-Fi,Living Room,
