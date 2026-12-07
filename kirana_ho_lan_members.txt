@@ -1,0 +1,24 @@
+PATEL KIRANA MART
+HEAD OFFICE DESK
+LOCAL NETWORK DETAILS
+
+1. LAPTOP DETAILS
+
+IP Address: 192.168.1.8
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.1.1
+
+2. MOBILE PHONE DETAILS
+
+IP Address: 192.168.1.9
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.1.1
+
+3. GATEWAY COMPARISON
+
+Laptop Gateway: 192.168.1.1
+Mobile Phone Gateway: 192.168.1.1
+
+RESULT:
+
+Both the laptop and mobile phone are connected to the same home Wi-Fi network. Both devices have the same default gateway (192.168.1.1). Therefore, they belong to the same local network..
