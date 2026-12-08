@@ -1,0 +1,2 @@
+cable_type,category_or_marking,shielded,connector,joins_what_to_what,tool_to_re-terminate,photo_filename
+Fibre-optic cable,Yellow cable; printed marking not readable,Not applicable / not confirmed,Green SC/APC-type fibre connector visible at termination box; other end not clearly visible,GTPL fibre termination box to GTPL router/ONT area (user confirmed yellow cable is connected),Fibre cleaver and fusion splicer (normally handled by a trained fibre technician),router.webp
