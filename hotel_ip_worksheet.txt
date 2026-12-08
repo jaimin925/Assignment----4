@@ -1,0 +1,50 @@
+HOTEL SABARMATI RESIDENCY
+IP ADDRESS WORKSHEET
+
+1. Network Configuration
+
+IPv4 Address: 172.29.234.11
+Subnet Mask: 255.255.255.0
+Default Gateway: 172.29.234.56
+DHCP Enabled: Yes
+DHCP Server: 172.29.234.56
+
+2. Subnet Calculation
+
+Subnet Mask:
+255.255.255.0
+
+Prefix Length:
+24 network bits = /24
+
+3. Network Address Calculation
+
+IP Address: 172.29.234.11
+Subnet Mask: 255.255.255.0
+
+Network Address:
+172.29.234.0
+
+4. Broadcast Address Calculation
+
+The last octet of the network ranges from 0 to 255.
+
+Broadcast Address:
+172.29.234.255
+
+5. Usable Hosts Calculation
+
+Total IP Addresses:
+2^(32 - 24) = 2^8 = 256
+
+Usable IP Addresses:
+256 - 2 = 254
+
+6. First and Last Usable Addresses
+
+First Usable Address:
+172.29.234.1
+
+Last Usable Address:
+172.29.234.254
+

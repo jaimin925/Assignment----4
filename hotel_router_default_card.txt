@@ -1,0 +1,22 @@
+HOTEL SABARMATI RESIDENCY
+ROUTER DEFAULT-SETUP CARD
+
+Network Connection: Home Wi-Fi
+
+Wi-Fi Adapter: Realtek RTL8852BE-VS
+
+IPv4 Address: 192.168.1.8
+
+Subnet Mask: 255.255.255.0
+
+Default Gateway: 192.168.1.1
+
+DHCP Enabled: Yes
+
+DHCP Server: 192.168.1.1
+
+Lease Obtained: 07 December 2026 22:31:50
+
+Lease Expires: 08 December 2026 22:31:52
+
+Router Login Page: router_login_page.png
